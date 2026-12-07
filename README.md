@@ -1,8 +1,8 @@
 # Simonchengyiran — Local AI Systems & Reproducible Graphics Lab
 
-[![Watch Simonchengyiran Full-Ecosystem AI Showreel (02:45 · 4K)](./assets/showreel-preview.gif)](https://yirancheng12-design.github.io/yirancheng12-design/)
+[![Watch Simonchengyiran Full-Ecosystem AI Showreel (02:51 · 4K)](./assets/showreel-preview.gif)](https://yirancheng12-design.github.io/yirancheng12-design/)
 
-> **▶ Full-Ecosystem Showreel (`02:45` · All 6 Repos + Embodied 3D)**: **[Watch Online with Sound & 10 Chapters (1080p)](https://yirancheng12-design.github.io/yirancheng12-design/)** · **[4K UHD Master (`3840×2160`)](https://github.com/yirancheng12-design/yirancheng12-design/releases/download/v3.0-full-showreel/Showreel_v3_Full165s_4K.mp4)** · **[1080p Master](https://github.com/yirancheng12-design/yirancheng12-design/releases/download/v3.0-full-showreel/Showreel_v3_Full165s_1080p.mp4)** · **[1080p Clean Voice (No BGM)](https://github.com/yirancheng12-design/yirancheng12-design/releases/download/v3.0-full-showreel/Showreel_v3_Full165s_1080p_NoBGM.mp4)**
+> **▶ Full-Ecosystem Showreel (`02:51` · All 6 Repos + Embodied 3D)**: **[Watch Online with Sound & 10 Chapters (1080p)](https://yirancheng12-design.github.io/yirancheng12-design/)** · **[4K UHD Master (`3840×2160`)](https://github.com/yirancheng12-design/yirancheng12-design/releases/download/v3.0-full-showreel/Showreel_v3_Full165s_4K.mp4)** · **[1080p Master](https://github.com/yirancheng12-design/yirancheng12-design/releases/download/v3.0-full-showreel/Showreel_v3_Full165s_1080p.mp4)** · **[1080p Clean Voice (No BGM)](https://github.com/yirancheng12-design/yirancheng12-design/releases/download/v3.0-full-showreel/Showreel_v3_Full165s_1080p_NoBGM.mp4)**
 
 I engineer local AI infrastructure, hybrid cloud-local agent toolchains, and evidence-focused GPU graphics experiments. Start with a small task or inspect a source-backed case; failures and unknowns belong in the record too.
 
@@ -21,4 +21,4 @@ I engineer local AI infrastructure, hybrid cloud-local agent toolchains, and evi
 
 Try one documented workflow and report the exact stage that failed, or contribute a comparable, redacted evidence record. See each repository's installation guide and contribution instructions. No stars or paid subscription are required to try the projects. Model hardware requirements depend on the model you choose.
 
-中文：构建并维护本地 FP4 推理集群、云边混合智能体工具链与可复核的显卡图形实验档案（点击上方封面即可在线播放 **2 分 45 秒全项目完整版中英双语技术介绍短片**，支持 10 章节一键跳转）。欢迎提交真实的试用反馈、安装问题或可复现记录；请先阅读各项目安装要求，并对日志和截图脱敏。
+中文：构建并维护本地 FP4 推理集群、云边混合智能体工具链与可复核的显卡图形实验档案（点击上方封面即可在线播放 **2 分 51 秒全项目完整版中英双语技术介绍短片**，支持 10 章节一键跳转）。欢迎提交真实的试用反馈、安装问题或可复现记录；请先阅读各项目安装要求，并对日志和截图脱敏。
